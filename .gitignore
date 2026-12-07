@@ -21,3 +21,7 @@
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# PCB fabrication files are kept out of this public repo
+hardware/sensor_board_gerbers/
+*.gbrjob
